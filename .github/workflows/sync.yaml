@@ -26,7 +26,6 @@ jobs:
         uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0
         with:
           token: ${{ inputs.override-token || secrets.GITHUB_TOKEN }}
-          persist-credentials: false
 
       - name: Current config
         run: |
